@@ -1,16 +1,12 @@
-MARIA VARSHAVSKA — SILVER EDITORIAL PORTFOLIO (V6)
-==================================================
-Approved presentation:
-- light editorial / pearl background
-- alternating graphite and light sections
-- silver/chrome accents
-- oversized magazine-style typography
-- asymmetric visual project gallery
-- discreet project titles and short captions beneath images
-- click a project cover to open its project detail; MAEV and GELIUS open their video players
-- responsive layout and UA/EN switch
+Maria Varshavska — AI Content Creator portfolio
 
-This is a review package. The currently published GitHub Pages website is not changed.
-Review locally first, then upload the updated files to the existing repository.
+Bilingual Ukrainian / English portfolio website.
+Files:
+- index.html
+- style.css
+- script.js
+- assets/ (project thumbnails and generated studio visual)
+- media/ (9 compressed MP4 project videos)
 
-Contact: varshavska88@gmail.com
+Publish all files and folders to the root of the GitHub Pages repository.
+Keep the folder structure unchanged. Open index.html locally to preview.
